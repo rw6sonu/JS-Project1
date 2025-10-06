@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Business Calculator</title>
+</head>
+
+<body>
+    <h2>Basic Business Calculator in JavaScript</h2>
+    <p id="output"></p>
+
+    <script>
+        // Arithmetic Operations
+        let a = prompt("Enter first number:");
+        let b = prompt("Enter second number:");
+        a = Number(a);
+        b = Number(b);
+        let sum = a + b;
+
+        document.write("<h3>Basic Arithmetic Operations</h3>");
+        document.write(`Addition:" ${sum} "<br>`);
+        document.write("Subtraction: " + (a - b), "<br>");
+        document.write("Multiplication: " + (a * b), "<br>");
+        document.write("Division: " + (a / b), "<br><hr>");
+
+        // Swapping two numbers
+        let x = 5, y = 10, temp;
+        temp = x;
+        x = y;
+        y = temp;
+        document.write("<h3>After Swapping:</h3>");
+        document.write(`x = " ${x} ", y = " ${y} "<br><hr>`);
+
+        // Grade Calculation (Direct Value)
+        let marks = 85;
+        let grade = "A";
+        document.write("<h3>Grade Calculation</h3>");
+        document.write(`Marks: " ${marks} ", Grade: " ${grade} "<br><hr>`);
+
+        // Bill Calculation
+        let price = 100, quantity = 5;
+        let total = price * quantity;
+        let discount = total * 0.10;
+        let net = total - discount;
+        document.write("<h3>Bill Calculation</h3>");
+        document.write(`Total: " ${total}  "<br>Discount: " ${discount} "<br>Net Amount: " ${net} "<br><hr>`);
+
+
+        // Simple Interest
+        let p = 1000, r = 5, t = 2;
+        let si = (p * r * t) / 100;
+        document.write("<h3>Simple Interest</h3>");
+        document.write(`Simple Interest: " ${si} "<br><hr>`);
+
+        // Employee Salary
+    let basic = 20000;
+    let hra = basic * 0.20;
+    let da = basic * 0.10;
+    let gross = basic + hra + da;
+    document.write("<h3>Employee Salary Calculation</h3>");
+    document.write(`Basic: " ${basic} "<br>HRA: " ${hra} "<br>DA: " ${da} "<br>Gross Salary: " ${gross}"<hr>`);
+    console.log("Gross Salary: " , gross);
+
+     // InnerHTML Example
+    document.getElementById("output").innerHTML = "All calculations are displayed successfully!";
+  </script>
+    </script>
+</body>
+
+</html>
